@@ -1,0 +1,25 @@
+{
+  "name": "email-campaign",
+  "version": "1.0.0",
+  "description": "Email campaign system for Route2Hire",
+  "type": "module",
+  "main": "emailCampaign.js",
+  "scripts": {
+    "start": "node emailCampaign.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "email",
+    "campaign",
+    "nodemailer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0",
+    "nodemailer": "^6.10.1",
+    "nodemon": "^3.1.10"
+  }
+}
